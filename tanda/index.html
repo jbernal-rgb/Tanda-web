@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TANDA · Running social: corre, conecta, repite</title>
+<meta name="description" content="TANDA es una app de running social para encontrar gente con la que salir a correr, apuntarte a quedadas y formar parte de una comunidad. A tu ritmo, sin presión.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TANDA · Corre. Conecta. Repite.">
+<meta property="og:description" content="Running social: correr es la excusa, conectar es el plan.">
+<meta property="og:image" content="img/hero.webp">
+<meta name="theme-color" content="#EE740F">
+<link rel="icon" href="img/logo-icono.png">
+<link rel="preload" href="fonts/racing-sans-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="nav" id="top">
+  <a class="logo" href="#top" aria-label="TANDA, inicio"><img src="img/logo-icono.png" alt="" width="30" height="30"><span>TANDA</span></a>
+  <button class="lang" id="lang" type="button" lang="eu" aria-label="Euskaraz ikusi · Cambiar a euskera">Euskara</button>
+  <button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i><i></i></button>
+  <nav class="nav__menu" id="menu" aria-label="Principal">
+    <a href="#como-funciona">Cómo funciona</a><a href="#quedadas">Quedadas</a><a href="#comunidad">Comunidad</a><a href="#faq">Preguntas</a>
+    <a class="btn btn--orange" href="#quedadas">Encuentra tu tanda</a>
+  </nav>
+</header>
+
+<main id="contenido">
+<section class="hero">
+  <div class="hero__text">
+    <p class="tag"><i class="dot"></i>Corre. Conecta. Repite.</p>
+    <h1>Correr es la excusa. Conectar, el plan.</h1>
+    <p class="lead">TANDA es una app de running social: encuentras gente con quien salir a correr, te apuntas a quedadas cerca de ti y descubres rutas nuevas. Aquí importa más la compañía que el cronómetro.</p>
+    <div class="actions"><a class="btn btn--dark" href="#como-funciona">Descubre cómo funciona</a><a class="btn btn--orange" href="#quedadas">Encuentra tu tanda</a></div>
+  </div>
+  <figure class="hero__img"><img src="img/hero.webp" alt="Grupo de corredores junto a la bahía de La Concha, en Donostia" width="1121" height="741" fetchpriority="high"><figcaption class="pill">Buena gente. Buenos kilómetros.</figcaption></figure>
+</section>
+
+<div class="strip" aria-hidden="true"><span>A tu ritmo</span><span>Sin presión</span><span>En compañía</span><span>Con ganas</span><span>A tu ritmo</span><span>Sin presión</span></div>
+
+<section class="sec steps" id="como-funciona" aria-labelledby="h-como">
+  <p class="eyebrow">Cómo funciona</p>
+  <h2 id="h-como">Tu próximo plan empieza con un paso.</h2>
+  <ol class="steps__list">
+    <li class="reveal"><span class="num">1</span><h3>Encuentra personas con las que correr</h3><p>Descubre quedadas cerca de ti: por la mañana, después del curro o cuando te venga bien.</p></li>
+    <li class="reveal"><span class="num">2</span><h3>Elige una tanda que se adapte a ti</h3><p>Hay sitio para todos los ritmos, también para el tuyo. Filtra por ciudad, distancia y nivel.</p></li>
+    <li class="reveal"><span class="num">3</span><h3>Disfruta, conoce gente y repite</h3><p>Unos kilómetros, una charla y quizá un café. Lo mejor de la ruta es con quién la compartes.</p></li>
+  </ol>
+  <p class="note">No necesitas una marca personal. Solo ganas de salir y compartir.</p>
+</section>
+
+<section class="sec quedadas" id="quedadas" aria-labelledby="h-q">
+  <p class="eyebrow">Quedadas</p>
+  <h2 id="h-q">Hay una tanda para ti.</h2>
+  <p class="demo">Datos de demostración: las quedadas de esta página son ejemplos y todavía no admiten inscripciones reales.</p>
+  <form class="filters" aria-label="Filtrar quedadas" onsubmit="return false">
+    <label>Ciudad<select id="f-city"><option value="">Todas</option><option value="Bilbao">Bilbao</option><option value="Donostia">Donostia</option><option value="Vitoria-Gasteiz">Vitoria-Gasteiz</option></select></label>
+    <label>Distancia<select id="f-dist"><option value="">Cualquiera</option><option value="4">Hasta 4 km</option><option value="5">Hasta 5 km</option><option value="6">Hasta 6 km</option></select></label>
+    <label>Nivel<select id="f-level"><option value="">Todos</option><option value="Para empezar">Para empezar</option><option value="Tranquilo">Tranquilo</option><option value="Todos los ritmos">Todos los ritmos</option></select></label>
+    <button type="reset" class="btn btn--line" id="f-reset">Limpiar</button>
+  </form>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="cards" id="cards">
+    <article class="card" data-city="Bilbao" data-km="5" data-level="Tranquilo" data-title="Kilómetros y café">
+      <div class="card__img"><img src="img/tanda-1.webp" alt="Grupo corriendo por Abandoibarra, Bilbao" loading="lazy" width="800" height="537"><span class="pill pill--o">Con café al final</span></div>
+      <div class="card__body"><h3>Kilómetros y café</h3>
+      <p class="when">Sáb, 12 jun · 09:30</p><p class="where">Bilbao · Abandoibarra</p>
+      <ul class="facts"><li><b>5 km</b>Distancia</li><li><b>7:00 min/km</b>Ritmo aprox.</li><li><b>Tranquilo</b>Nivel</li></ul>
+      <p class="avail avail--ok"><i></i>Quedan 6 plazas · 14/20 apuntados</p>
+      <button class="btn btn--green" data-open>Consultar tanda</button></div>
+    </article>
+    <article class="card" data-city="Donostia" data-km="6" data-level="Todos los ritmos" data-title="El afterwork que sienta bien">
+      <div class="card__img"><img src="img/tanda-2.webp" alt="Grupo corriendo junto a La Zurriola, Donostia" loading="lazy" width="800" height="537"><span class="pill pill--o">Fuera estrés</span></div>
+      <div class="card__body"><h3>El afterwork que sienta bien</h3>
+      <p class="when">Jue, 17 jun · 19:00</p><p class="where">Donostia · La Zurriola</p>
+      <ul class="facts"><li><b>6 km</b>Distancia</li><li><b>5:45–7:30</b>Ritmo aprox.</li><li><b>Todos</b>Nivel</li></ul>
+      <p class="avail avail--few"><i></i>Últimas 2 plazas · 18/20 apuntados</p>
+      <button class="btn btn--green" data-open>Consultar tanda</button></div>
+    </article>
+    <article class="card" data-city="Vitoria-Gasteiz" data-km="4" data-level="Para empezar" data-title="Domingo sin prisa">
+      <div class="card__img"><img src="img/tanda-3.webp" alt="Grupo corriendo por Salburua, Vitoria-Gasteiz" loading="lazy" width="800" height="537"><span class="pill pill--o">Tu primera tanda</span></div>
+      <div class="card__body"><h3>Domingo sin prisa</h3>
+      <p class="when">Dom, 20 jun · 10:00</p><p class="where">Vitoria-Gasteiz · Salburua</p>
+      <ul class="facts"><li><b>4 km</b>Distancia</li><li><b>7:30 min/km</b>Ritmo aprox.</li><li><b>Para empezar</b>Nivel</li></ul>
+      <p class="avail avail--full"><i></i>Completa · lista de espera</p>
+      <button class="btn btn--green" data-open>Consultar tanda</button></div>
+    </article>
+  </div>
+  <p class="empty" id="empty" hidden>Ninguna quedada encaja con esos filtros. Prueba a limpiarlos.</p>
+</section>
+
+<section class="comunidad" id="comunidad" aria-labelledby="h-c">
+  <div class="comunidad__photo"><img src="img/comunidad.webp" alt="Amigos sentados y riendo después de correr junto a la ría" loading="lazy" width="900" height="900"></div>
+  <div class="comunidad__text">
+    <p class="eyebrow">Más que running</p>
+    <h2 id="h-c">No coleccionamos récords. Coleccionamos buenos ratos.</h2>
+    <p>Creemos en los kilómetros que acercan. En saludar a alguien nuevo. En ese «¿repetimos?» al terminar. Da igual si empiezas hoy o si llevas años corriendo: aquí no hay que demostrar nada. Solo ser tú.</p>
+    <p class="values">Sin piques. Sin prisas. Con gente.</p>
+    <p class="demo demo--dark">Testimonios de ejemplo, ficticios y solo ilustrativos.</p>
+    <div class="quotes">
+      <blockquote><p>«Llegué sin conocer a nadie y me fui con plan para el domingo siguiente.»</p><footer>Persona ficticia · Bilbao</footer></blockquote>
+      <blockquote><p>«Por fin un grupo donde nadie mira el reloj.»</p><footer>Persona ficticia · Donostia</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sec faq" id="faq" aria-labelledby="h-f">
+  <div><p class="eyebrow">Preguntas frecuentes</p><h2 id="h-f">¿Te queda alguna duda?</h2><p class="lead2">La primera vez siempre da un poco de cosa. Te lo ponemos fácil.</p></div>
+  <div class="faq__list">
+    <details open><summary>¿Qué es TANDA?</summary><p>Una app de running social. Sirve para encontrar gente con la que correr, apuntarte a quedadas y formar parte de una comunidad. Lo importante es la conexión, no las estadísticas.</p></details>
+    <details><summary>¿Necesito experiencia para participar?</summary><p>No. Hay tandas para empezar, de ritmo tranquilo y para todos los ritmos. Aquí se corre en compañía, no contra el reloj.</p></details>
+    <details><summary>¿La aplicación es gratuita?</summary><p>Todavía no hay información de precios publicada. En cuanto esté definida, la encontrarás aquí.</p></details>
+    <details><summary>¿Puedo crear mi propia tanda?</summary><p>Es una de las ideas centrales de TANDA: proponer una quedada y que se apunte gente. La creación de tandas estará disponible con la app.</p></details>
+    <details><summary>¿Cómo puedo conocer a otros participantes?</summary><p>Corriendo con ellos. Cada quedada es un grupo pequeño, con tiempo para charlar y, si apetece, un café al final.</p></details>
+    <details><summary>¿Qué pasa si no puedo asistir a una quedada?</summary><p>No pasa nada. Avisa al grupo con tiempo para que otra persona pueda ocupar tu plaza y apúntate a la siguiente.</p></details>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="h-cta">
+  <h2 id="h-cta">Tu próxima tanda empieza aquí.</h2>
+  <p>Tu próxima buena compañía está a una tanda de distancia.</p>
+  <a class="btn btn--dark btn--lg" href="#avisame">Descubre la aplicación</a>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer__grid">
+    <div><a class="logo logo--w" href="#top"><img src="img/logo-icono.png" alt="" width="30" height="30"><span>TANDA</span></a>
+      <p>Running social para conectar personas. Correr es la excusa; conectar, el plan.</p></div>
+    <nav aria-label="Pie de página"><h3>Navegación</h3><a href="#como-funciona">Cómo funciona</a><a href="#quedadas">Quedadas</a><a href="#comunidad">Comunidad</a><a href="#faq">Preguntas</a></nav>
+    <div><h3>Redes y contacto</h3><p class="soon">Redes sociales y correo de contacto: próximamente.</p></div>
+    <form class="notify" id="avisame" novalidate>
+      <h3>Avísame del lanzamiento</h3>
+      <label for="mail">Tu correo electrónico</label>
+      <div class="notify__row"><input id="mail" type="email" autocomplete="email" required aria-describedby="mail-msg"><button class="btn btn--orange" type="submit">Avisadme</button></div>
+      <p id="mail-msg" class="msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+  <p class="footer__big" aria-hidden="true">TANDA</p>
+  <div class="footer__bottom"><p>© 2026 TANDA. Correr es mejor en compañía.</p><p class="legal"><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#cookies">Cookies</a><a href="legal.html#aviso-legal">Aviso legal</a></p></div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <h3 id="dlg-t"></h3><p id="dlg-p"></p>
+  <p data-i18n="dlg-note">Esta es una quedada de demostración: <b>todavía no se puede reservar plaza</b>. Las inscripciones llegarán con la app y necesitarán un sistema de cuentas y plazas.</p>
+  <button class="btn btn--dark" id="dlg-x">Entendido</button>
+</dialog>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
